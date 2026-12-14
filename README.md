@@ -92,8 +92,7 @@
   <a href="https://github.com/wywpro">
     <img alt="GitHub Profile" src="https://img.shields.io/badge/GITHUB-wywpro-0b1020?style=for-the-badge&logo=github&logoColor=00f0ff&labelColor=131c33" />
   </a>
-  <!-- Replace your-email@example.com with your real email address -->
-  <a href="mailto:your-email@example.com">
+  <a href="mailto:wuyuwenpro@gmail.com">
     <img alt="Email Contact" src="https://img.shields.io/badge/EMAIL-GET%20IN%20TOUCH-0b1020?style=for-the-badge&logo=gmail&logoColor=c084fc&labelColor=131c33" />
   </a>
 </div>
