@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="WYWPRO Cyber Hero Banner (Light)">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="55%" stop-color="#eef2ff"/>
+      <stop offset="100%" stop-color="#f3e8ff"/>
+    </linearGradient>
+    <linearGradient id="neon-text-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="50%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#9333ea"/>
+    </linearGradient>
+    <linearGradient id="border-grad-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#7c3aed" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="scan-grad-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0284c7" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid-light" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#4f46e5" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <clipPath id="card-clip-light">
+      <rect x="1" y="1" width="898" height="258" rx="16"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .scanline { animation: scan 6s linear infinite; }
+      .pulse-dot { animation: pulse 2.2s ease-in-out infinite; }
+      .orbit-cw { transform-origin: 760px 130px; animation: spin-cw 22s linear infinite; }
+      .orbit-ccw { transform-origin: 760px 130px; animation: spin-ccw 14s linear infinite; }
+      @keyframes scan {
+        0% { transform: translateY(-60px); }
+        100% { transform: translateY(280px); }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.3; }
+      }
+      @keyframes spin-cw {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spin-ccw {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card-clip-light)">
+    <rect width="900" height="260" fill="url(#bg-light)"/>
+    <rect width="900" height="260" fill="url(#grid-light)"/>
+    <rect class="scanline" x="0" y="0" width="900" height="56" fill="url(#scan-grad-light)"/>
+
+    <line x1="40" y1="24" x2="210" y2="24" stroke="#0284c7" stroke-opacity="0.45" stroke-width="1.5"/>
+    <circle cx="215" cy="24" r="2.5" fill="#0284c7" class="pulse-dot"/>
+    <line x1="680" y1="236" x2="860" y2="236" stroke="#7c3aed" stroke-opacity="0.45" stroke-width="1.5"/>
+
+    <rect x="44" y="46" width="292" height="26" rx="13" fill="#ffffff" fill-opacity="0.88" stroke="#0284c7" stroke-opacity="0.35" stroke-width="1"/>
+    <circle cx="60" cy="59" r="4" fill="#0284c7" class="pulse-dot"/>
+    <text x="73" y="63" class="mono" font-size="11" fill="#475569" letter-spacing="1.2">SYSTEM ONLINE //</text>
+    <text x="196" y="63" class="mono" font-size="11" fill="#0284c7" font-weight="600" letter-spacing="1.1">WYWPRO.DEV</text>
+
+    <text x="44" y="138" class="sans" font-size="56" font-weight="800" fill="url(#neon-text-light)" letter-spacing="3">WYWPRO</text>
+    <text x="46" y="172" class="mono" font-size="13.5" fill="#334155" letter-spacing="2.2">AI AGENT ARCHITECT  ·  QUANT SYSTEMS  ·  FULL-STACK</text>
+
+    <rect x="44" y="196" width="142" height="24" rx="6" fill="#ffffff" fill-opacity="0.85" stroke="#0284c7" stroke-opacity="0.35"/>
+    <text x="115" y="212" text-anchor="middle" class="mono" font-size="11" fill="#0369a1">MULTI-AGENT XDR</text>
+
+    <rect x="198" y="196" width="136" height="24" rx="6" fill="#ffffff" fill-opacity="0.85" stroke="#7c3aed" stroke-opacity="0.35"/>
+    <text x="266" y="212" text-anchor="middle" class="mono" font-size="11" fill="#6d28d9">QUANT ENGINE</text>
+
+    <rect x="346" y="196" width="142" height="24" rx="6" fill="#ffffff" fill-opacity="0.85" stroke="#4f46e5" stroke-opacity="0.35"/>
+    <text x="417" y="212" text-anchor="middle" class="mono" font-size="11" fill="#4338ca">TS · PYTHON · NEXT</text>
+
+    <g>
+      <circle cx="760" cy="130" r="82" fill="none" stroke="#4f46e5" stroke-opacity="0.16" stroke-width="1"/>
+      <circle cx="760" cy="130" r="64" fill="none" stroke="#7c3aed" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="14 8 4 8" class="orbit-cw"/>
+      <circle cx="760" cy="130" r="44" fill="none" stroke="#0284c7" stroke-opacity="0.55" stroke-width="1.8" stroke-dasharray="28 12" class="orbit-ccw"/>
+      <circle cx="760" cy="130" r="22" fill="#ffffff" stroke="#7c3aed" stroke-opacity="0.6" stroke-width="1.5"/>
+      <circle cx="760" cy="130" r="7" fill="#0284c7" class="pulse-dot"/>
+      <line x1="760" y1="36" x2="760" y2="52" stroke="#0284c7" stroke-opacity="0.55" stroke-width="1.5"/>
+      <line x1="760" y1="208" x2="760" y2="224" stroke="#0284c7" stroke-opacity="0.55" stroke-width="1.5"/>
+      <line x1="666" y1="130" x2="682" y2="130" stroke="#7c3aed" stroke-opacity="0.55" stroke-width="1.5"/>
+      <line x1="838" y1="130" x2="854" y2="130" stroke="#7c3aed" stroke-opacity="0.55" stroke-width="1.5"/>
+      <text x="760" y="242" text-anchor="middle" class="mono" font-size="9.5" fill="#64748b" letter-spacing="2">CORE // v2.6</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="898" height="258" rx="16" fill="none" stroke="url(#border-grad-light)" stroke-width="1.5"/>
+</svg>

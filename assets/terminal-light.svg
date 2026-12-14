@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 248" width="900" height="248" role="img" aria-label="About Me Terminal Card (Light)">
+  <defs>
+    <linearGradient id="term-border-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#7c3aed" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.45"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .blink { animation: blink 1.1s step-end infinite; }
+      @keyframes blink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="246" rx="14" fill="#ffffff" stroke="url(#term-border-l)" stroke-width="1.2"/>
+  <path d="M 15 1 H 885 Q 899 1 899 15 V 36 H 1 V 15 Q 1 1 15 1 Z" fill="#f1f5f9"/>
+  <line x1="1" y1="36" x2="899" y2="36" stroke="#e2e8f0" stroke-width="1"/>
+  <circle cx="24" cy="19" r="5.5" fill="#f43f5e"/>
+  <circle cx="42" cy="19" r="5.5" fill="#f59e0b"/>
+  <circle cx="60" cy="19" r="5.5" fill="#10b981"/>
+  <text x="450" y="23" text-anchor="middle" class="mono" font-size="11.5" fill="#475569">wyw@matrix — zsh — ~/profile.json</text>
+
+  <text x="26" y="66" class="mono" font-size="13">
+    <tspan fill="#0284c7">➜</tspan>
+    <tspan fill="#7c3aed"> ~/wywpro</tspan>
+    <tspan fill="#0f172a"> cat profile.json</tspan>
+  </text>
+
+  <text x="26" y="92" class="mono" font-size="12.5" fill="#64748b">{</text>
+
+  <text x="44" y="114" class="mono" font-size="12.5">
+    <tspan fill="#0369a1">"identity"</tspan><tspan fill="#64748b">: </tspan><tspan fill="#0f172a">"wyw (wywpro)"</tspan><tspan fill="#64748b">,</tspan>
+  </text>
+  <text x="44" y="136" class="mono" font-size="12.5">
+    <tspan fill="#0369a1">"role"</tspan><tspan fill="#64748b">: </tspan><tspan fill="#7c3aed">"AI Agent Architect &amp; Quant Systems Builder"</tspan><tspan fill="#64748b">,</tspan>
+  </text>
+  <text x="44" y="158" class="mono" font-size="12.5">
+    <tspan fill="#0369a1">"building"</tspan><tspan fill="#64748b">: [</tspan><tspan fill="#059669">"ShadowTrace Multi-Agent XDR"</tspan><tspan fill="#64748b">, </tspan><tspan fill="#059669">"WYWQUANT CS2 Engine"</tspan><tspan fill="#64748b">],</tspan>
+  </text>
+  <text x="44" y="180" class="mono" font-size="12.5">
+    <tspan fill="#0369a1">"focus"</tspan><tspan fill="#64748b">: [</tspan><tspan fill="#d97706">"Autonomous Agents"</tspan><tspan fill="#64748b">, </tspan><tspan fill="#d97706">"Quantitative Strategy"</tspan><tspan fill="#64748b">, </tspan><tspan fill="#d97706">"Full-Stack Systems"</tspan><tspan fill="#64748b">],</tspan>
+  </text>
+  <text x="44" y="202" class="mono" font-size="12.5">
+    <tspan fill="#0369a1">"motto"</tspan><tspan fill="#64748b">: </tspan><tspan fill="#0f172a">"Shipping high-signal, autonomous software with precision."</tspan>
+  </text>
+
+  <text x="26" y="224" class="mono" font-size="12.5" fill="#64748b">}</text>
+
+  <rect x="704" y="54" width="170" height="62" rx="8" fill="#f8fafc" stroke="#0284c7" stroke-opacity="0.3"/>
+  <text x="718" y="74" class="mono" font-size="10.5" fill="#64748b">STATUS</text>
+  <text x="718" y="92" class="mono" font-size="12" fill="#059669" font-weight="600">● OPEN TO COLLAB</text>
+  <text x="718" y="108" class="mono" font-size="10.5" fill="#475569">AI · SEC · QUANT</text>
+
+  <text x="704" y="224" class="mono" font-size="12.5">
+    <tspan fill="#0284c7">➜</tspan>
+    <tspan fill="#7c3aed"> ~/wywpro</tspan>
+  </text>
+  <rect x="794" y="212" width="8" height="14" fill="#0284c7" class="blink"/>
+</svg>
